@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BistroAI - Modern Culinary Experience",
+  "description": "An AI-powered gourmet food shop featuring a smart menu, nutritional analysis, and a mood-based dish recommender using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
